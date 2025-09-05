@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <!-- daisyui cdn link -->
+     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <main class="flex justify-center">
+        
+        <div class="mockup-phone bg-white">
+            <div class="mockup-phone-camera"></div>
+            <div class="mockup-phone-display grid place-content-center">
+                <!-- total amount balance -->
+                <div class="stats shadow">
+                    <div class="stat text-center">
+                        <div class="stat-title text-2xl font-bold text-black">Total Amount</div>
+                        <div id="amount" class="stat-value">89400</div>
+                        
+                    </div>
+                </div>
+                <div class="divider"></div>
+                <!-- others btn -->
+                <div class="">
+                    <button id="add-btn" class="btn">Add Money</button>
+                    <button id="cash-btn" class="btn">Cash Out</button>
+                    <button id="transaction-btn" class="btn">Transaction</button>
+                </div>
+                <div class="divider"></div>
+                <!-- add money form -->
+                <div id="add-form" class=" card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+                    <div class="card-body">
+                        <fieldset class="fieldset">
+                        <label class="label text-xl font-bold">Add Money Balance</label>
+                        <input id="add-money-input-field" type="email" class="input" placeholder="Amount" />
+                        <label class="label text-xl font-bold">Pin</label>
+                        <input id="add-money-pin-number" type="password" class="input" placeholder="Your Pin Number" />
+                        <button id="add-money-btn" class="btn btn-neutral mt-4">Add Money</button>
+                        </fieldset>
+                    </div>
+                </div>
+                <!-- cash out form -->
+                 <div id="cash-form" class="hidden card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+                    <div class="card-body">
+                        <fieldset class="fieldset">
+                        <label class="label text-xl font-bold">Cash Out Balance</label>
+                        <input id="cash-out-input-field" type="email" class="input" placeholder="Amount"/>
+                        <label class="label text-xl font-bold">Pin</label>
+                        <input id="cash-out-pin-number" type="password" class="input" placeholder="Your Pin Number" />
+                        <button id="cash-out-btn" class="btn btn-neutral mt-4">Cash Out</button>
+                        </fieldset>
+                    </div>
+                </div>
+                <!-- transaction form -->
+                 <div id="transaction-section" class="hidden">
+                    <h2 class="text-2xl text-center" >Transaction history</h2>
+                    <div class="divider"></div>
+                 </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- script link cdn link -->
+    <script src="ulities.js"></script>
+    <script src="addmoney.js"></script>
+    <script src="cashOut.js"></script>
+    <script src="script.js"></script>
+    <script src="transaction.js"></script>
+    
+</body>
+</html>

@@ -1,0 +1,9 @@
+document.getElementById('add-btn').addEventListener('click',function(){
+    buttonClick('add-form')
+})
+document.getElementById('cash-btn').addEventListener('click',function(){
+    buttonClick('cash-form')
+})
+document.getElementById('transaction-btn').addEventListener('click',function(){
+    buttonClick('transaction-section')
+})
